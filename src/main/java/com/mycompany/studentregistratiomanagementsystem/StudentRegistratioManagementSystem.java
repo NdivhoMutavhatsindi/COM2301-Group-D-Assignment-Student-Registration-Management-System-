@@ -11,7 +11,9 @@ package com.mycompany.studentregistratiomanagementsystem;
 public class StudentRegistratioManagementSystem {
 
     public static void main(String[] args) {
-        SRMS frame = new SRMS();
+        
+        DBConnection.getConnection();
+        SRM_Panels_JFrame frame = new SRM_Panels_JFrame();
         
         frame.setVisible(true);
     }
